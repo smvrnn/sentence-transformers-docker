@@ -1,0 +1,7 @@
+einops==0.8.1
+flash_attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3/flash_attn-2.8.3+cu12torch2.8cxx11abiTRUE-cp313-cp313-linux_x86_64.whl#sha256=7dd8c64a414130c82d83a472f5498c1b899fba37a30e2a793a7a4dc5dd61a062
+sentence-transformers==5.1.1
+torch==2.8.0
+torchvision==0.23.0
+litestar[standard]>=2.4.0,<3.0.0
+pydantic==2.12.3
